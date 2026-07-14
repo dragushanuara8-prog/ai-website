@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Villa Esmeralda | Luxury Spanish Villa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="header">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">VILLA ESMERALDA</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>The Gallery</h1>
+      <p>A visual journey through Villa Esmeralda — from sun-drenched terraces to candlelit interiors.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Filters -->
+  <section class="section" style="padding-top:1rem;">
+    <div class="container">
+      <div class="gallery-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="exterior">Exteriors</button>
+        <button class="filter-btn" data-filter="interior">Interiors</button>
+        <button class="filter-btn" data-filter="pool">Pool & Terrace</button>
+        <button class="filter-btn" data-filter="gardens">Gardens</button>
+        <button class="filter-btn" data-filter="views">Views</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Category: exterior -->
+        <div class="gallery-item fade-in" data-category="exterior">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Villa exterior facade" loading="lazy">
+          <div class="gallery-overlay"><span>The Grand Entrance</span></div>
+        </div>
+        <div class="gallery-item fade-in" data-category="exterior">
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&q=80" alt="Villa courtyard" loading="lazy">
+          <div class="gallery-overlay"><span>Central Courtyard</span></div>
+        </div>
+        <div class="gallery-item fade-in" data-category="exterior">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="Villa at dusk" loading="lazy">
+          <div class="gallery-overlay"><span>Golden Hour</span></div>
+        </div>
+
+        <!-- Category: interior -->
+        <div class="gallery-item fade-in" data-category="interior">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600&q=80" alt="Luxury living room" loading="lazy">
+          <div class="gallery-overlay"><span>The Grand Salon</span></div>
+        </div>
+        <div class="gallery-item fade-in" data-category="interior">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80" alt="Elegant bedroom" loading="lazy">
+          <div class="gallery-overlay"><span>Master Suite</span></div>
+        </div>
+        <div class="gallery-item fade-in" data-category="interior">
+          <img src="https://images.unsplash.com/photo-1600566753086-00f18f6b0050?w=600&q=80" alt="Dining room" loading="lazy">
+          <div class="gallery-overlay"><span>Formal Dining Room</span></div>
+        </div>
+        <div class="gallery-item fade-in" data-category="interior">
+          <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=600&q=80" alt="Luxury bathroom" loading="lazy">
+          <div class="gallery-overlay"><span>Marble Bath</span></div>
+        </div>
+        <div class="gallery-item fade-in" data-category="interior">
+          <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80" alt="Kitchen" loading="lazy">
+          <div class="gallery-overlay"><span>Gourmet Kitchen</span></div>
+        </div>
+
+        <!-- Category: pool -->
+        <div class="gallery-item fade-in" data-category="pool">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80" alt="Infinity pool" loading="lazy">
+          <div class="gallery-overlay"><span>Infinity Pool</span></div>
+        </div>
+        <div class="gallery-item fade-in" data-category="pool">
+          <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=600&q=80" alt="Pool at sunset" loading="lazy">
+          <div class="gallery-overlay"><span>Pool at Dusk</span></div>
+        </div>
+        <div class="gallery-item fade-in" data-category="pool">
+          <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600&q=80" alt="Terrace lounging" loading="lazy">
+          <div class="gallery-overlay"><span>Sun Terrace</span></div>
+        </div>
+
+        <!-- Category: gardens -->
+        <div class="gallery-item fade-in" data-category="gardens">
+          <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&q=80" alt="Mediterranean garden" loading="lazy">
+          <div class="gallery-overlay"><span>Olive Grove</span></div>
+        </div>
+        <div class="gallery-item fade-in" data-category="gardens">
+          <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?w=600&q=80" alt="Garden path" loading="lazy">
+          <div class="gallery-overlay"><span>Cypress Walk</span></div>
+        </div>
+        <div class="gallery-item fade-in" data-category="gardens">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80" alt="Lavender field" loading="lazy">
+          <div class="gallery-overlay"><span>Lavender Fields</span></div>
+        </div>
+
+        <!-- Category: views -->
+        <div class="gallery-item fade-in" data-category="views">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80" alt="Mediterranean view" loading="lazy">
+          <div class="gallery-overlay"><span>Sea View</span></div>
+        </div>
+        <div class="gallery-item fade-in" data-category="views">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=80" alt="Mountain view" loading="lazy">
+          <div class="gallery-overlay"><span>Sierra Blanca</span></div>
+        </div>
+        <div class="gallery-item fade-in" data-category="views">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600&q=80" alt="Sunset panorama" loading="lazy">
+          <div class="gallery-overlay"><span>Sunset Panorama</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev">&#10094;</button>
+    <img src="" alt="" id="lightboxImg">
+    <button class="lightbox-nav lightbox-next" id="lightboxNext">&#10095;</button>
+  </div>
+
+  <!-- CTA -->
+  <section class="section" style="text-align:center;">
+    <div class="container">
+      <h2>Picture Yourself Here</h2>
+      <hr class="gold-divider center">
+      <a href="contact.html" class="btn btn-primary">Book Your Stay</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Villa Esmeralda</h4>
+          <p>A 16th-century restored cortijo in the hills above Marbella, offering the finest in Spanish luxury hospitality.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About the Villa</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>Ctra. de Ronda, Km 8.5</p>
+          <p>29600 Marbella, Málaga</p>
+          <p>+34 951 234 567</p>
+          <a href="mailto:concierge@villaesmeralda.com">concierge@villaesmeralda.com</a>
+        </div>
+        <div class="footer-col">
+          <h4>Follow</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Pinterest</a>
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Villa Esmeralda. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
